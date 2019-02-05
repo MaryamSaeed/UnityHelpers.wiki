@@ -1,2 +1,4 @@
-# Welcome to the MobileHelpers wiki!
-Current Mobile Helper Module : the Mobile Touch/mouse Handler to Control the Camera Rotation.
+# Welcome to the UnityHelpers wiki!
+Current Unity Helper Module : 
+* the Camera Touch/mouse Handler to Control the Camera Rotation.
+* the navigation module to navigate through the scene in an animated fashion suitable for VR navigation.
